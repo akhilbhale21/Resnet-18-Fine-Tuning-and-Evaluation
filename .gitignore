@@ -1,0 +1,16 @@
+# Data
+asl-alphabet/
+
+# Checkpoints and results (large, reproducible)
+checkpoints/
+checkpoints_30/
+results/
+results_30/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Large/binary artifacts
+*.pth
+*.png
